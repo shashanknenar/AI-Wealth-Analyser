@@ -1,7 +1,7 @@
 import os
 from kiteconnect import KiteConnect
 
-api_key = "r0sh9xa8b0m9xz6z"
+api_key = "your_api_key_here"  # Replace with your actual API key
 token_file = "zerodha_token.txt"
 
 try:

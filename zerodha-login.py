@@ -2,8 +2,8 @@
 from kiteconnect import KiteConnect
 
 # --- PASTE YOUR KEYS HERE ---
-api_key = "r0sh9xa8b0m9xz6z"
-api_secret = "ykk4yteq18zkxxp3vwre5rj9vday8dnt"
+api_key = "your_api_key_here"  # Replace with your actual API key
+api_secret = "your_api_secret_here"  # Replace with your actual API secret
 # ----------------------------
 
 kite = KiteConnect(api_key=api_key)

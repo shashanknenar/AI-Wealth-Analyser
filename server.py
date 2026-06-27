@@ -35,8 +35,8 @@ init_db()
 
 # --- ROUTES (All attached to the one 'app' instance) ---
 
-API_KEY = "r0sh9xa8b0m9xz6z"
-API_SECRET = "ykk4yteq18zkxxp3vwre5rj9vday8dnt"
+API_KEY = "your_api_key_here"
+API_SECRET = "your_api_secret_here"
 
 @app.get("/api/auth/login")
 def broker_login():

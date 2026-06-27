@@ -32,7 +32,7 @@ def get_stock_price(ticker: str) -> str:
 def get_portfolio_data() -> str:
     """Retrieves current stock holdings from secure live Zerodha API."""
     # --- CONFIGURATION ---
-    api_key = "r0sh9xa8b0m9xz6z"  
+    api_key = "your_api_key_here"  
     # ---------------------
     
     print("[Tool Execution] Connecting to Zerodha API...")
