@@ -1,0 +1,21 @@
+  <svg 
+    width="28" 
+    height="28" 
+    viewBox="0 0 24 24" 
+    fill="none" 
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    {/* Rupee Double Top Bar (Shirorekha) */}
+    <line x1="4" y1="5" x2="20" y2="5" stroke="#e3e3e3" strokeWidth="2.5" strokeLinecap="round" />
+    <line x1="5" y1="9" x2="16" y2="9" stroke="#8e918f" strokeWidth="2" strokeLinecap="round" />
+    
+    {/* The curved '3' shape of Devanagari 'अ' */}
+    <path d="M8 5C12 5 13 7 13 8.5C13 10.5 11 12 9 12C12 12 14.5 13.5 14.5 17C14.5 20.5 7 20 7 20" stroke="#e3e3e3" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    
+    {/* Vertical Stem & Connecting Crossbar */}
+    <line x1="18" y1="5" x2="18" y2="20" stroke="#e3e3e3" strokeWidth="2.5" strokeLinecap="round" />
+    <line x1="12" y1="13.5" x2="18" y2="13.5" stroke="#8e918f" strokeWidth="2" strokeLinecap="round" />
+    
+    {/* AI Node at the intersection */}
+    <circle cx="18" cy="13.5" r="3" fill="#e3e3e3" />
+  </svg>

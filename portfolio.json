@@ -1,0 +1,19 @@
+{
+  "investor_profile": {
+    "risk_tolerance": "Moderate",
+    "target_cash_allocation_pct": 10.0
+  },
+  "holdings": [
+    {
+      "ticker": "ASHOKLEY.NS",
+      "shares": 1000,
+      "average_buy_price": 140.0
+    },
+    {
+      "ticker": "TRENT.NS",
+      "shares": 50,
+      "average_buy_price": 4000.0
+    }
+  ],
+  "cash_balance_inr": 50000.0
+}

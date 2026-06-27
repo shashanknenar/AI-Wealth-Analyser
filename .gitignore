@@ -1,0 +1,18 @@
+# === Python & Backend Security ===
+venv/
+.env
+__pycache__/
+*.pyc
+zerodha_token.txt
+
+# === React Frontend (local-stock-react) ===
+local-stock-react/node_modules/
+local-stock-react/dist/
+local-stock-react/.env.local
+local-stock-react/.env.*.local
+
+# === Operating System Files ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
